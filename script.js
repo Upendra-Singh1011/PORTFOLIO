@@ -26,11 +26,11 @@
       'B.Tech CSE @ IIST Indore',
     ];
 
-    var phraseIdx  = 0;
-    var charIdx    = 0;
-    var deleting   = false;
-    var pauseDelay = 1800;
-    var typeSpeed  = 60;
+    var phraseIdx   = 0;
+    var charIdx     = 0;
+    var deleting    = false;
+    var pauseDelay  = 1800;
+    var typeSpeed   = 60;
     var deleteSpeed = 35;
 
     function tick() {
@@ -48,7 +48,7 @@
         charIdx--;
         el.textContent = current.slice(0, charIdx);
         if (charIdx === 0) {
-          deleting = false;
+          deleting  = false;
           phraseIdx = (phraseIdx + 1) % phrases.length;
         }
       }
@@ -97,9 +97,9 @@
      3. Hamburger menu
   ───────────────────────────────────────────── */
   function initHamburger() {
-    var burger  = qs('#hamburger');
-    var menu    = qs('#nav-menu');
-    var links   = qsa('.nav-link');
+    var burger = qs('#hamburger');
+    var menu   = qs('#nav-menu');
+    var links  = qsa('.nav-link');
 
     if (!burger || !menu) return;
 
@@ -170,8 +170,8 @@
         btn.classList.add('active');
 
         cards.forEach(function (card) {
-          var cats  = (card.dataset.categories || '').split(' ');
-          var show  = filter === 'all' || cats.includes(filter);
+          var cats = (card.dataset.categories || '').split(' ');
+          var show = filter === 'all' || cats.includes(filter);
 
           if (show) {
             card.classList.remove('hidden', 'fade-out');
@@ -193,7 +193,6 @@
   function initCopyEmail() {
     var btn   = qs('#copy-email-btn');
     var label = qs('#copy-email-label');
-    var icon  = qs('#copy-icon');
 
     if (!btn) return;
 
@@ -202,12 +201,12 @@
 
     function showCopied() {
       if (label) label.textContent = 'Copied! ✓';
-      btn.style.borderColor = 'var(--color-accent)';
-      btn.style.backgroundColor = 'var(--color-accent-light)';
+      btn.style.borderColor       = 'var(--navy)';
+      btn.style.backgroundColor   = 'var(--light-grey)';
 
       setTimeout(function () {
         if (label) label.textContent = original;
-        btn.style.borderColor = '';
+        btn.style.borderColor     = '';
         btn.style.backgroundColor = '';
       }, 2200);
     }
@@ -248,29 +247,29 @@
 
     var fields = {
       name: {
-        input: qs('#form-name'),
-        error: qs('#name-error'),
+        input:    qs('#form-name'),
+        error:    qs('#name-error'),
         validate: function (v) {
-          if (!v.trim())       return 'Name is required.';
-          if (v.trim().length < 2) return 'Must be at least 2 characters.';
+          if (!v.trim())            return 'Name is required.';
+          if (v.trim().length < 2)  return 'Must be at least 2 characters.';
           return '';
         },
       },
       email: {
-        input: qs('#form-email'),
-        error: qs('#email-error'),
+        input:    qs('#form-email'),
+        error:    qs('#email-error'),
         validate: function (v) {
-          if (!v.trim()) return 'Email is required.';
+          if (!v.trim())                               return 'Email is required.';
           if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) return 'Enter a valid email.';
           return '';
         },
       },
       message: {
-        input: qs('#form-message'),
-        error: qs('#message-error'),
+        input:    qs('#form-message'),
+        error:    qs('#message-error'),
         validate: function (v) {
-          if (!v.trim())       return 'Message is required.';
-          if (v.trim().length < 10) return 'Must be at least 10 characters.';
+          if (!v.trim())             return 'Message is required.';
+          if (v.trim().length < 10)  return 'Must be at least 10 characters.';
           return '';
         },
       },
@@ -278,7 +277,7 @@
 
     Object.values(fields).forEach(function (f) {
       if (!f.input) return;
-      f.input.addEventListener('blur',  function () { validateField(f); });
+      f.input.addEventListener('blur', function () { validateField(f); });
       f.input.addEventListener('input', function () {
         if (f.input.classList.contains('invalid')) validateField(f);
       });
@@ -309,11 +308,11 @@
       }
 
       submitBtn.textContent = 'Sending…';
-      submitBtn.disabled = true;
+      submitBtn.disabled    = true;
 
       fetch(action, {
-        method: 'POST',
-        body: new FormData(form),
+        method:  'POST',
+        body:    new FormData(form),
         headers: { Accept: 'application/json' },
       }).then(function (res) {
         if (res.ok) {
@@ -326,14 +325,14 @@
         fields.message.error.textContent = 'Network error. Please email me directly.';
       }).finally(function () {
         submitBtn.textContent = 'Send Message';
-        submitBtn.disabled = false;
+        submitBtn.disabled    = false;
       });
     });
 
     function showSuccess() {
-      successMsg.hidden = false;
+      successMsg.hidden     = false;
       submitBtn.textContent = 'Send Message';
-      submitBtn.disabled = false;
+      submitBtn.disabled    = false;
       successMsg.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       setTimeout(function () { successMsg.hidden = true; }, 5000);
     }

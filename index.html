@@ -10,6 +10,9 @@
   <meta property="og:type" content="website" />
   <title>Upendra Singh · Developer Portfolio</title>
 
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314243A'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Inter%2C system-ui%2C sans-serif' font-weight='700' font-size='13' fill='%23FFFFFF'%3EUS%3C/text%3E%3C/svg%3E" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -17,13 +20,18 @@
 </head>
 <body>
 
-  <!-- ───────────────────────────────────────────
+  <!-- ═══════════════════════════════════════════
        NAVBAR
-  ─────────────────────────────────────────── -->
+  ═══════════════════════════════════════════ -->
   <header class="navbar" id="navbar" role="banner">
     <div class="nav-inner container">
+
       <a href="#hero" class="nav-logo" aria-label="Back to top">
-        <span class="nav-logo-bracket">&lt;</span>Upendra<span class="nav-logo-accent">Singh</span><span class="nav-logo-bracket">/&gt;</span>
+        <svg class="nav-logo-mark" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="32" height="32" rx="7" fill="#14243A"/>
+          <text x="50%" y="50%" dominant-baseline="central" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="13" fill="#FFFFFF">US</text>
+        </svg>
+        <span class="nav-logo-name">Upendra Singh</span>
       </a>
 
       <button class="hamburger" id="hamburger"
@@ -45,33 +53,37 @@
           Resume ↓
         </a>
       </nav>
+
     </div>
   </header>
 
   <main id="main-content">
 
-    <!-- ───────────────────────────────────────────
+    <!-- ═══════════════════════════════════════════
          HERO
-    ─────────────────────────────────────────── -->
+    ═══════════════════════════════════════════ -->
     <section class="hero" id="hero" aria-label="Introduction">
+
+      <!-- Dot-grid background -->
       <div class="hero-bg" aria-hidden="true">
-        <div class="hero-grid"></div>
-        <div class="hero-gradient"></div>
+        <div class="hero-dot-grid"></div>
       </div>
 
       <div class="container hero-inner">
+
+        <!-- Left column -->
         <div class="hero-content reveal">
           <div class="hero-badge">
-            <span class="hero-badge-dot"></span>
+            <span class="hero-badge-dot" aria-hidden="true"></span>
             Available for Internships
           </div>
 
           <h1 class="hero-heading">
-            Hi, I'm <span class="accent">Upendra Singh</span>
+            Hi, I'm <span class="text-navy">Upendra Singh</span>
           </h1>
 
-          <div class="hero-role">
-            <span class="role-text" id="role-text"></span><span class="role-cursor">|</span>
+          <div class="hero-role" aria-label="Current role">
+            <span class="role-text" id="role-text"></span><span class="role-cursor" aria-hidden="true">|</span>
           </div>
 
           <p class="hero-bio">
@@ -109,64 +121,68 @@
             <a href="https://github.com/Upendra-Singh1011" class="btn btn-ghost"
               target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in new tab)">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
-              GitHub
+              GitHub ↗
             </a>
           </div>
         </div>
 
-        <!-- Professional Photo Card -->
-        <div class="hero-visual reveal">
+        <!-- Right column: Profile card -->
+        <div class="hero-visual reveal" aria-hidden="false">
           <div class="profile-card">
-            <!-- Photo with professional CSS treatment -->
+            <!-- Blue gradient header strip -->
+            <div class="profile-card-strip" aria-hidden="true"></div>
+
+            <!-- Photo overlapping strip -->
             <div class="profile-photo-wrap">
-              <div class="profile-photo-ring"></div>
-              <div class="profile-photo-ring ring-2"></div>
               <img
                 src="assets/upendra-pro.png"
                 alt="Upendra Singh — Python Backend Developer"
                 class="profile-photo"
-                width="220"
-                height="220"
-                onerror="this.style.display='none';this.parentElement.querySelector('.profile-photo-fallback').style.display='flex'"
+                width="140"
+                height="140"
+                onerror="this.style.display='none';document.getElementById('profile-photo-fallback').style.display='flex'"
               />
-              <!-- Fallback if image not found -->
-              <div class="profile-photo-fallback" style="display:none">
-                <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".4"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              <div class="profile-photo-fallback" id="profile-photo-fallback" style="display:none" aria-label="Profile photo placeholder">
+                <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".4" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
               </div>
-              <div class="profile-photo-badge" aria-label="Open to work">
-                <span class="profile-badge-dot"></span>Open to Work
+              <div class="profile-work-badge" aria-label="Open to work">
+                <span class="profile-badge-dot" aria-hidden="true"></span>Open to Work
               </div>
             </div>
 
-            <!-- Info below photo -->
+            <!-- Card info -->
             <div class="profile-card-info">
               <h3 class="profile-card-name">Upendra Singh</h3>
               <p class="profile-card-role">Python Backend Developer</p>
               <p class="profile-card-college">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
                 IIST Indore · B.Tech CSE '28
               </p>
-              <div class="profile-card-links">
-                <a href="https://github.com/Upendra-Singh1011" target="_blank" rel="noopener noreferrer" class="profile-card-link" aria-label="GitHub">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
-                </a>
-                <a href="https://www.linkedin.com/in/upendra-singh-b11212337" target="_blank" rel="noopener noreferrer" class="profile-card-link" aria-label="LinkedIn">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-                </a>
-                <a href="assets/Upendra_Singh_Resume.pdf" class="profile-card-link" download aria-label="Download Resume">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                </a>
-              </div>
             </div>
+
+            <!-- Icon links -->
+            <div class="profile-card-links">
+              <a href="https://github.com/Upendra-Singh1011" target="_blank" rel="noopener noreferrer" class="profile-card-link" aria-label="GitHub">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/upendra-singh-b11212337" target="_blank" rel="noopener noreferrer" class="profile-card-link" aria-label="LinkedIn">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </a>
+              <a href="assets/Upendra_Singh_Resume.pdf" class="profile-card-link" download aria-label="Download Resume">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              </a>
+            </div>
+
           </div>
         </div>
+
       </div>
     </section>
 
-    <!-- ───────────────────────────────────────────
+    <!-- ═══════════════════════════════════════════
          ABOUT
-    ─────────────────────────────────────────── -->
-    <section class="section" id="about" aria-labelledby="about-heading">
+    ═══════════════════════════════════════════ -->
+    <section class="section section-alt" id="about" aria-labelledby="about-heading">
       <div class="container">
         <div class="about-grid">
 
@@ -177,14 +193,14 @@
                 src="assets/upendra-pro.png"
                 alt="Upendra Singh"
                 class="about-photo"
-                width="300"
-                height="300"
+                width="280"
+                height="340"
                 onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"
               />
-              <div class="about-photo-placeholder" style="display:none">
-                <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" opacity=".3"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              <div class="about-photo-placeholder" style="display:none" aria-label="Photo placeholder">
+                <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" opacity=".3" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
               </div>
-              <div class="about-photo-frame" aria-hidden="true"></div>
+              <div class="about-photo-accent" aria-hidden="true"></div>
             </div>
 
             <div class="about-quick-facts">
@@ -209,7 +225,7 @@
 
           <!-- Right: bio + highlights -->
           <div class="about-text-col reveal">
-            <span class="section-eyebrow">Who I Am</span>
+            <span class="section-eyebrow">— Who I Am</span>
             <h2 class="section-heading" id="about-heading">About Me</h2>
 
             <div class="about-body">
@@ -233,28 +249,28 @@
 
             <div class="about-highlights">
               <div class="about-highlight-item">
-                <span class="highlight-icon">🐍</span>
+                <span class="highlight-icon" aria-hidden="true">🐍</span>
                 <div>
                   <span class="highlight-title">Python Backend</span>
                   <span class="highlight-sub">REST APIs, JDBC, Node.js, Streamlit</span>
                 </div>
               </div>
               <div class="about-highlight-item">
-                <span class="highlight-icon">🤖</span>
+                <span class="highlight-icon" aria-hidden="true">🤖</span>
                 <div>
                   <span class="highlight-title">AI &amp; ML</span>
                   <span class="highlight-sub">Scikit-learn, Pandas, LLM APIs</span>
                 </div>
               </div>
               <div class="about-highlight-item">
-                <span class="highlight-icon">📡</span>
+                <span class="highlight-icon" aria-hidden="true">📡</span>
                 <div>
                   <span class="highlight-title">IoT Systems</span>
                   <span class="highlight-sub">Arduino, Embedded C/C++, Sensors</span>
                 </div>
               </div>
               <div class="about-highlight-item">
-                <span class="highlight-icon">🌐</span>
+                <span class="highlight-icon" aria-hidden="true">🌐</span>
                 <div>
                   <span class="highlight-title">Networking</span>
                   <span class="highlight-sub">Cisco CCNA, Cybersecurity Basics</span>
@@ -264,7 +280,7 @@
 
             <div class="about-cta">
               <a href="assets/Upendra_Singh_Resume.pdf" class="btn btn-primary" download>
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
                 Download Resume
               </a>
               <a href="#contact" class="btn btn-outline">Let's Talk →</a>
@@ -275,17 +291,18 @@
       </div>
     </section>
 
-    <!-- ───────────────────────────────────────────
+    <!-- ═══════════════════════════════════════════
          PROJECTS
-    ─────────────────────────────────────────── -->
+    ═══════════════════════════════════════════ -->
     <section class="section" id="projects" aria-labelledby="projects-heading">
       <div class="container">
+
         <div class="section-title-row reveal">
           <div>
-            <span class="section-eyebrow">What I've Built</span>
+            <span class="section-eyebrow">— What I've Built</span>
             <h2 class="section-heading" id="projects-heading">Projects</h2>
           </div>
-          <div class="filter-bar" role="group" aria-label="Filter by category">
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
             <button class="filter-btn active" data-filter="all">All</button>
             <button class="filter-btn" data-filter="ml-ai">ML &amp; AI</button>
             <button class="filter-btn" data-filter="iot">IoT</button>
@@ -304,111 +321,131 @@
                 alt="NutriTrack Smart Soil dashboard screenshot"
                 class="card-preview-img"
                 loading="lazy"
-                onerror="this.parentElement.classList.add('card-preview-hidden')"
+                onerror="this.closest('.card-preview').classList.add('card-preview-hidden')"
               />
               <div class="card-preview-overlay">
                 <span class="card-preview-label">Live Dashboard</span>
               </div>
             </div>
-            <div class="card-top">
-              <div class="card-icon card-icon-iot" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10"/><path d="M12 6v6l4 2"/><circle cx="18" cy="6" r="4" fill="currentColor" opacity=".2"/><path d="M16 4l4 4-4 4"/></svg>
+            <div class="card-body">
+              <div class="card-top">
+                <div class="card-badges">
+                  <span class="badge badge-iot">IoT</span>
+                  <span class="badge badge-ml">ML &amp; AI</span>
+                </div>
               </div>
-              <div class="card-badges">
-                <span class="badge badge-iot">IoT</span>
-                <span class="badge badge-ml">ML &amp; AI</span>
+              <div class="card-trophy-banner">
+                <span aria-hidden="true">🏆</span> Smart India Hackathon 2026 · Internal Round · 6th Place
               </div>
-            </div>
-            <div class="card-trophy-banner">
-              <span>🏆</span> Smart India Hackathon 2026 · Internal Round · 6th Place
-            </div>
-            <h3 class="card-title">NutriTrack — Smart Agriculture Platform</h3>
-            <p class="card-desc">
-              Built end-to-end during the 24-hour HACKATHON-2026 at IIST (17–18 July). Tracks temperature,
-              soil moisture, pH and NPK levels in real time, then delivers crop and fertilizer recommendations.
-              Presented as project <code>SIH26076</code> with Team 555_Four Direction.
-            </p>
-            <div class="card-tags" aria-label="Tech stack">
-              <span class="tag">IoT Sensors</span>
-              <span class="tag">Python</span>
-              <span class="tag">Data Visualization</span>
-              <span class="tag">NPK</span>
+              <h3 class="card-title">NutriTrack — Smart Agriculture Platform</h3>
+              <p class="card-desc">
+                Built end-to-end during the 24-hour HACKATHON-2026 at IIST (17–18 July). Tracks temperature,
+                soil moisture, pH and NPK levels in real time, then delivers crop and fertilizer recommendations.
+                Presented as project <code>SIH26076</code> with Team 555_Four Direction.
+              </p>
+              <div class="card-tags" aria-label="Tech stack">
+                <span class="tag">IoT Sensors</span>
+                <span class="tag">Python</span>
+                <span class="tag">Data Visualization</span>
+                <span class="tag">NPK</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-private">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                  Private
+                </span>
+              </div>
             </div>
           </article>
 
           <!-- Mausam -->
           <article class="project-card reveal" data-categories="ml-ai core-software" role="listitem">
-            <div class="card-top">
-              <div class="card-icon card-icon-ml" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9z"/></svg>
+            <div class="card-body">
+              <div class="card-top">
+                <div class="card-badges">
+                  <span class="badge badge-ml">ML &amp; AI</span>
+                  <span class="badge badge-software">Software</span>
+                </div>
               </div>
-              <div class="card-badges">
-                <span class="badge badge-ml">ML &amp; AI</span>
-                <span class="badge badge-software">Software</span>
+              <div class="card-trophy-banner">
+                <span aria-hidden="true">🏆</span> Smart India Hackathon 2026 Prelims
               </div>
-            </div>
-            <div class="card-trophy-banner">
-              <span>🏆</span> Smart India Hackathon 2026 Prelims
-            </div>
-            <h3 class="card-title">Mausam: AI-Driven Weather App</h3>
-            <p class="card-desc">
-              Personalized weather application with dynamic widgets, smart alerts, and AI-powered
-              recommendations. Presented at the SIH 2026 internal hackathon (project SIH26076)
-              with Team 555_Four Direction.
-            </p>
-            <div class="card-tags" aria-label="Tech stack">
-              <span class="tag">Python</span>
-              <span class="tag">AI / LLM</span>
-              <span class="tag">REST API</span>
-              <span class="tag">Dynamic UI</span>
+              <h3 class="card-title">Mausam: AI-Driven Weather App</h3>
+              <p class="card-desc">
+                Personalized weather application with dynamic widgets, smart alerts, and AI-powered
+                recommendations. Presented at the SIH 2026 internal hackathon (project SIH26076)
+                with Team 555_Four Direction.
+              </p>
+              <div class="card-tags" aria-label="Tech stack">
+                <span class="tag">Python</span>
+                <span class="tag">AI / LLM</span>
+                <span class="tag">REST API</span>
+                <span class="tag">Dynamic UI</span>
+              </div>
+              <div class="card-footer">
+                <a href="https://github.com/Upendra-Singh1011" target="_blank" rel="noopener noreferrer" class="card-github-link" aria-label="View code on GitHub">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                  View Code
+                </a>
+              </div>
             </div>
           </article>
 
           <!-- Anti-Theft -->
           <article class="project-card reveal" data-categories="iot" role="listitem">
-            <div class="card-top">
-              <div class="card-icon card-icon-iot" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <div class="card-body">
+              <div class="card-top">
+                <div class="card-badges">
+                  <span class="badge badge-iot">IoT</span>
+                </div>
               </div>
-              <div class="card-badges">
-                <span class="badge badge-iot">IoT</span>
+              <h3 class="card-title">Anti-Theft Detection System</h3>
+              <p class="card-desc">
+                Team-built real-time intrusion detection prototype using IoT sensors and embedded
+                hardware, developed during a 5-day college IoT workshop. Applied sensor fusion
+                and automated alert triggering.
+              </p>
+              <div class="card-tags" aria-label="Tech stack">
+                <span class="tag">Embedded C/C++</span>
+                <span class="tag">IoT Sensors</span>
+                <span class="tag">Arduino</span>
               </div>
-            </div>
-            <h3 class="card-title">Anti-Theft Detection System</h3>
-            <p class="card-desc">
-              Team-built real-time intrusion detection prototype using IoT sensors and embedded
-              hardware, developed during a 5-day college IoT workshop. Applied sensor fusion
-              and automated alert triggering.
-            </p>
-            <div class="card-tags" aria-label="Tech stack">
-              <span class="tag">Embedded C/C++</span>
-              <span class="tag">IoT Sensors</span>
-              <span class="tag">Arduino</span>
+              <div class="card-footer">
+                <span class="card-private">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                  Private
+                </span>
+              </div>
             </div>
           </article>
 
           <!-- Secure Voting -->
           <article class="project-card reveal" data-categories="java core-software" role="listitem">
-            <div class="card-top">
-              <div class="card-icon card-icon-software" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            <div class="card-body">
+              <div class="card-top">
+                <div class="card-badges">
+                  <span class="badge badge-java">Java</span>
+                  <span class="badge badge-software">Software</span>
+                </div>
               </div>
-              <div class="card-badges">
-                <span class="badge badge-java">Java</span>
-                <span class="badge badge-software">Software</span>
+              <h3 class="card-title">Secure Voting System</h3>
+              <p class="card-desc">
+                Digital voting mini-project covering OOP vote design, authentication, secure file
+                handling, collections and exception handling. Built as a team project with
+                Ujjwal Nagar and Virendra Patlawdiya.
+              </p>
+              <div class="card-tags" aria-label="Tech stack">
+                <span class="tag">Java</span>
+                <span class="tag">OOP</span>
+                <span class="tag">File Handling</span>
+                <span class="tag">Collections</span>
               </div>
-            </div>
-            <h3 class="card-title">Secure Voting System</h3>
-            <p class="card-desc">
-              Digital voting mini-project covering OOP vote design, authentication, secure file
-              handling, collections and exception handling. Built as a team project with
-              Ujjwal Nagar and Virendra Patlawdiya.
-            </p>
-            <div class="card-tags" aria-label="Tech stack">
-              <span class="tag">Java</span>
-              <span class="tag">OOP</span>
-              <span class="tag">File Handling</span>
-              <span class="tag">Collections</span>
+              <div class="card-footer">
+                <a href="https://github.com/Upendra-Singh1011" target="_blank" rel="noopener noreferrer" class="card-github-link" aria-label="View code on GitHub">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                  View Code
+                </a>
+              </div>
             </div>
           </article>
 
@@ -416,13 +453,13 @@
       </div>
     </section>
 
-    <!-- ───────────────────────────────────────────
+    <!-- ═══════════════════════════════════════════
          SKILLS
-    ─────────────────────────────────────────── -->
+    ═══════════════════════════════════════════ -->
     <section class="section section-alt" id="skills" aria-labelledby="skills-heading">
       <div class="container">
         <div class="reveal">
-          <span class="section-eyebrow">My Toolkit</span>
+          <span class="section-eyebrow">— My Toolkit</span>
           <h2 class="section-heading" id="skills-heading">Skills</h2>
         </div>
 
@@ -430,7 +467,7 @@
 
           <div class="skill-group reveal">
             <div class="skill-group-header">
-              <span class="skill-group-icon">{ }</span>
+              <span class="skill-group-icon" aria-hidden="true">{ }</span>
               <h3 class="skill-group-label">Languages</h3>
             </div>
             <div class="skill-tags" role="list">
@@ -447,7 +484,7 @@
 
           <div class="skill-group reveal">
             <div class="skill-group-header">
-              <span class="skill-group-icon">⚙</span>
+              <span class="skill-group-icon" aria-hidden="true">⚙</span>
               <h3 class="skill-group-label">Backend &amp; Data</h3>
             </div>
             <div class="skill-tags" role="list">
@@ -464,7 +501,7 @@
 
           <div class="skill-group reveal">
             <div class="skill-group-header">
-              <span class="skill-group-icon">🛠</span>
+              <span class="skill-group-icon" aria-hidden="true">🛠</span>
               <h3 class="skill-group-label">Tools &amp; Platforms</h3>
             </div>
             <div class="skill-tags" role="list">
@@ -478,7 +515,7 @@
 
           <div class="skill-group reveal">
             <div class="skill-group-header">
-              <span class="skill-group-icon">🧠</span>
+              <span class="skill-group-icon" aria-hidden="true">🧠</span>
               <h3 class="skill-group-label">Concepts</h3>
             </div>
             <div class="skill-tags" role="list">
@@ -494,21 +531,21 @@
       </div>
     </section>
 
-    <!-- ───────────────────────────────────────────
+    <!-- ═══════════════════════════════════════════
          EDUCATION & CERTIFICATIONS
-    ─────────────────────────────────────────── -->
+    ═══════════════════════════════════════════ -->
     <section class="section" id="education" aria-labelledby="education-heading">
       <div class="container">
         <div class="reveal">
-          <span class="section-eyebrow">Background</span>
+          <span class="section-eyebrow">— Background</span>
           <h2 class="section-heading" id="education-heading">Education &amp; Certifications</h2>
         </div>
 
-        <!-- Timeline -->
+        <!-- Education Timeline -->
         <div class="edu-timeline">
 
           <div class="timeline-item reveal" aria-label="B.Tech degree">
-            <div class="timeline-dot accent-dot"></div>
+            <div class="timeline-dot accent-dot" aria-hidden="true"></div>
             <div class="timeline-card">
               <div class="timeline-meta">
                 <span class="timeline-year">2024 – 2028</span>
@@ -520,7 +557,7 @@
           </div>
 
           <div class="timeline-item reveal" aria-label="Class XII">
-            <div class="timeline-dot"></div>
+            <div class="timeline-dot" aria-hidden="true"></div>
             <div class="timeline-card">
               <div class="timeline-meta">
                 <span class="timeline-year">2024</span>
@@ -595,13 +632,13 @@
       </div>
     </section>
 
-    <!-- ───────────────────────────────────────────
+    <!-- ═══════════════════════════════════════════
          CONTACT
-    ─────────────────────────────────────────── -->
+    ═══════════════════════════════════════════ -->
     <section class="section section-alt" id="contact" aria-labelledby="contact-heading">
       <div class="container">
         <div class="reveal">
-          <span class="section-eyebrow">Get in Touch</span>
+          <span class="section-eyebrow">— Get in Touch</span>
           <h2 class="section-heading" id="contact-heading">Contact</h2>
           <p class="section-subtext">Open to internship opportunities, collaborations, and project ideas.</p>
         </div>
@@ -616,52 +653,52 @@
             </p>
 
             <div class="contact-links">
+
               <a href="https://github.com/Upendra-Singh1011"
-                class="contact-link" target="_blank" rel="noopener noreferrer">
-                <span class="contact-link-icon">
+                class="contact-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                <span class="contact-link-icon" aria-hidden="true">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
                 </span>
                 <div class="contact-link-text">
                   <span class="contact-link-label">GitHub</span>
                   <span class="contact-link-value">Upendra-Singh1011</span>
                 </div>
-                <svg class="contact-link-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+                <svg class="contact-link-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
               </a>
 
               <a href="https://www.linkedin.com/in/upendra-singh-b11212337"
-                class="contact-link" target="_blank" rel="noopener noreferrer">
-                <span class="contact-link-icon">
+                class="contact-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                <span class="contact-link-icon" aria-hidden="true">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
                 </span>
                 <div class="contact-link-text">
                   <span class="contact-link-label">LinkedIn</span>
                   <span class="contact-link-value">upendra-singh-b11212337</span>
                 </div>
-                <svg class="contact-link-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+                <svg class="contact-link-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
               </a>
 
-              <a href="assets/Upendra_Singh_Resume.pdf" class="contact-link" download>
-                <span class="contact-link-icon">
+              <a href="assets/Upendra_Singh_Resume.pdf" class="contact-link" download aria-label="Download resume PDF">
+                <span class="contact-link-icon" aria-hidden="true">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
                 </span>
                 <div class="contact-link-text">
                   <span class="contact-link-label">Resume</span>
                   <span class="contact-link-value">Download PDF</span>
                 </div>
-                <svg class="contact-link-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <svg class="contact-link-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
               </a>
 
-              <!-- Copy email — replace us960954@gmail.com below if needed -->
               <button class="contact-link contact-link-btn"
-                id="copy-email-btn" data-email="us960954@gmail.com">
-                <span class="contact-link-icon">
+                id="copy-email-btn" data-email="us960954@gmail.com" aria-label="Copy email address">
+                <span class="contact-link-icon" aria-hidden="true">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
                 </span>
                 <div class="contact-link-text">
                   <span class="contact-link-label">Email</span>
                   <span class="contact-link-value" id="copy-email-label">us960954@gmail.com</span>
                 </div>
-                <svg class="contact-link-arrow" id="copy-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                <svg class="contact-link-arrow" id="copy-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
               </button>
 
             </div>
@@ -669,11 +706,6 @@
 
           <!-- Right: contact form -->
           <div class="contact-form-wrap reveal">
-            <!--
-              Replace YOUR_FORM_ID with your Formspree form ID.
-              Sign up at https://formspree.io, create a form, copy the ID.
-              e.g. action="https://formspree.io/f/abcdefgh"
-            -->
             <form id="contact-form" class="contact-form"
               action="https://formspree.io/f/mnpvqvoq"
               method="POST" novalidate aria-label="Contact form">
@@ -707,8 +739,8 @@
                 <span class="form-error" id="message-error" aria-live="polite"></span>
               </div>
 
-              <button type="submit" class="btn btn-primary btn-full" id="form-submit">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              <button type="submit" class="btn btn-submit btn-full" id="form-submit">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
                 Send Message
               </button>
               <p class="form-success" id="form-success" aria-live="polite" hidden>
@@ -723,14 +755,21 @@
 
   </main>
 
-  <!-- ───────────────────────────────────────────
+  <!-- ═══════════════════════════════════════════
        FOOTER
-  ─────────────────────────────────────────── -->
+  ═══════════════════════════════════════════ -->
   <footer class="footer" role="contentinfo">
     <div class="container footer-inner">
-      <p class="footer-copy">
-        © 2025 <strong>Upendra Singh</strong> · Built with HTML, CSS &amp; Vanilla JS
-      </p>
+      <div class="footer-brand">
+        <svg class="footer-logo-mark" width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="32" height="32" rx="7" fill="#14243A"/>
+          <text x="50%" y="50%" dominant-baseline="central" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="13" fill="#FFFFFF">US</text>
+        </svg>
+        <div>
+          <span class="footer-name">Upendra Singh</span>
+          <p class="footer-copy">© 2025 · Built with HTML, CSS &amp; Vanilla JS</p>
+        </div>
+      </div>
       <div class="footer-links">
         <a href="https://github.com/Upendra-Singh1011" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://www.linkedin.com/in/upendra-singh-b11212337" target="_blank" rel="noopener noreferrer">LinkedIn</a>
