@@ -1,0 +1,14 @@
+# Conversion scripts (not needed in repo)
+convert_resume.ps1
+convert_resume.vbs
+assets/convert_log.txt
+assets/README.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+*.swp
